@@ -1,0 +1,8 @@
+[package]
+name = "marketplace-autorecharge"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "marketplace-service"
+path = "src/marketplace_service.rs"
